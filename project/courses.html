@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | CS Technologies Rawalpindi</title>
+  <meta name="description" content="Explore IT courses at CS Technologies — Programming, Web Development, Cybersecurity, AI, Data Analytics and more." />
+  <meta name="theme-color" content="#0D1B2A" />
+  <script>(function(){var t=localStorage.getItem('theme')||'dark';if(t==='dark')document.documentElement.classList.add('dark');})();</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1f44'/><text x='50' y='62' font-size='42' text-anchor='middle' fill='%2322d3ee' font-family='Arial' font-weight='bold'>CS</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+        darkMode: 'class',
+    theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy:  '#0D1B2A',
+              deep:  '#1B263B',
+              cyan:  '#00F5FF',
+              accent:'#FF6B00',
+              gold:  '#fbbf24'
+            }
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body:    ['Inter', 'sans-serif']
+          },
+          boxShadow: {
+            glow: '0 0 30px rgba(34,211,238,0.35)',
+            soft: '0 10px 40px -10px rgba(0,0,0,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="courses" class="font-body text-slate-800 antialiased overflow-x-hidden dark:text-slate-100">
+
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 z-[90] bg-gradient-to-r from-brand-cyan to-brand-accent w-0"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2 group" aria-label="CS Technologies home">
+        <svg viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg" class="h-20 w-auto group-hover:scale-110 transition" aria-label="CS Technologies logo">
+  <rect x="0" y="0" width="110" height="130" rx="14" fill="#ffffff" stroke="#29ABE2" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 5 22 L 16 22 L 30 52 L 16 82 L 5 82 L 18 52 Z" fill="#29ABE2"/>
+  <path d="M 13 30 L 22 30 L 31 52 L 22 74 L 13 74 L 22 52 Z" fill="#2E3192"/>
+  <text x="62" y="62" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="900"><tspan fill="#29ABE2">C</tspan><tspan fill="#2E3192">S</tspan></text>
+  <text x="55" y="95" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#2E3192" font-weight="500">Technologies</text>
+</svg>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-1 font-medium text-sm">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="courses.html">Courses</a></li>
+        <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li><a class="nav-link" href="government.html">Gov. Programs</a></li>
+        <li><a class="nav-link" href="schedule.html">Schedule</a></li>
+        <li><a class="nav-link" href="instructors.html">Instructors</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-1.5">
+        <!-- Theme toggle -->
+        <button id="theme-toggle" class="w-10 h-10 rounded-lg glass flex items-center justify-center" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun text-brand-accent hidden dark:block"></i>
+          <i class="fa-solid fa-moon text-brand-cyan dark:hidden"></i>
+        </button>
+        <!-- Search bar -->
+        <div class="relative hidden lg:block">
+          <input id="nav-search" type="text" placeholder="Search..." class="w-32 px-3 py-1.5 pl-8 rounded-lg text-sm bg-white dark:bg-white/10 border border-cyan-500/40 dark:border-white/15 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-brand-cyan focus:w-40 transition-all" />
+          <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <div id="search-results" class="absolute top-full right-0 mt-2 w-72 max-h-80 overflow-y-auto rounded-xl bg-brand-navy border border-brand-cyan/30 shadow-2xl hidden z-50 dark:bg-brand-deep dark:bg-brand-navy"></div>
+        </div>
+
+        <a href="enroll.html" class="hidden sm:inline-flex btn-primary text-sm">Enroll Now</a>
+        <button id="menu-toggle" class="lg:hidden w-10 h-10 rounded-lg glass flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars text-brand-cyan"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-brand-navy/95 backdrop-blur-xl border-t border-white/10">
+      <div class="px-4 py-3">
+        <div class="relative">
+          <input id="nav-search-mobile" type="text" placeholder="Search courses..." class="w-full px-4 py-2 pl-9 rounded-lg text-sm bg-white dark:bg-white/10 border border-cyan-500/40 dark:border-white/15 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-brand-cyan" />
+          <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <div id="search-results-mobile" class="absolute top-full left-0 right-0 mt-2 max-h-64 overflow-y-auto rounded-xl bg-brand-navy border border-brand-cyan/30 shadow-2xl hidden z-50 dark:bg-brand-deep dark:bg-brand-navy"></div>
+        </div>
+      </div>
+      <ul class="px-4 py-4 space-y-1 font-medium">
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="index.html">Home</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="about.html">About</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="courses.html">Courses</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="certifications.html">Certifications</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="government.html">Gov. Programs</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="schedule.html">Schedule</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="instructors.html">Instructors</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="contact.html">Contact</a></li>
+        <li><a class="block py-2 px-3 rounded-lg bg-brand-accent text-white text-center mt-2" href="enroll.html">Enroll Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="pt-16">
+    <!-- Animated background (matches index page) -->
+    <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+      <div class="hero-bg absolute inset-0"></div>
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+      <div class="absolute inset-0 particle-dots opacity-30"></div>
+      <div class="floating-shapes absolute inset-0" aria-hidden="true">
+        <span class="shape shape-1"><i class="fa-brands fa-python"></i></span>
+        <span class="shape shape-2"><i class="fa-brands fa-js"></i></span>
+        <span class="shape shape-3"><i class="fa-brands fa-react"></i></span>
+        <span class="shape shape-4"><i class="fa-solid fa-network-wired"></i></span>
+        <span class="shape shape-5"><i class="fa-solid fa-shield-halved"></i></span>
+        <span class="shape shape-6"><i class="fa-brands fa-html5"></i></span>
+      </div>
+    </div>
+<section id="courses" class="py-20 bg-slate-50 dark:bg-brand-deep/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Our Programs</span>
+          <h2>Explore Courses</h2>
+          <p>Filter by category to find the right course for you.</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div id="course-filters" class="flex flex-wrap justify-center gap-2 mb-10" data-aos="fade-up">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="programming">Programming</button>
+          <button class="filter-tab" data-filter="web">Web Development</button>
+          <button class="filter-tab" data-filter="networking">Networking</button>
+          <button class="filter-tab" data-filter="security">Cybersecurity</button>
+          <button class="filter-tab" data-filter="design">Graphics/Design</button>
+          <button class="filter-tab" data-filter="office">Office/Freelancing</button>
+          <button class="filter-tab" data-filter="languages">Languages</button>
+        </div>
+
+        <!-- Course grid (rendered by JS) -->
+        <div id="course-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+<!-- ============ COURSE MODAL ============ -->
+    <div id="course-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+      <div class="glass rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 relative">
+        <button id="modal-close" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-brand-accent flex items-center justify-center" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <div id="modal-content"></div>
+      </div>  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-brand-navy text-slate-300 pt-16 pb-6 dark:bg-brand-deep dark:bg-brand-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <svg viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg" class="h-32 w-auto" aria-label="CS Technologies logo">
+  <rect x="0" y="0" width="110" height="130" rx="14" fill="#ffffff" stroke="#29ABE2" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 5 22 L 16 22 L 30 52 L 16 82 L 5 82 L 18 52 Z" fill="#29ABE2"/>
+  <path d="M 13 30 L 22 30 L 31 52 L 22 74 L 13 74 L 22 52 Z" fill="#2E3192"/>
+  <text x="62" y="62" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="900"><tspan fill="#29ABE2">C</tspan><tspan fill="#2E3192">S</tspan></text>
+  <text x="55" y="95" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#2E3192" font-weight="500">Technologies</text>
+</svg>
+        </div>
+        <p class="text-sm">IT training, certifications & government skills programs in Rawalpindi, Pakistan.</p>
+        <div class="flex gap-3 mt-4">
+          <a class="social-ico" href="https://www.facebook.com/share/1Dxk9Rs6bh/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a class="hover:text-brand-cyan" href="about.html">About</a></li>
+          <li><a class="hover:text-brand-cyan" href="courses.html">Courses</a></li>
+          <li><a class="hover:text-brand-cyan" href="certifications.html">Certifications</a></li>
+          <li><a class="hover:text-brand-cyan" href="government.html">Gov. Programs</a></li>
+          <li><a class="hover:text-brand-cyan" href="schedule.html">Schedule</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Contact</h4>
+        <ul class="space-y-2 text-sm">
+          <li><i class="fa-solid fa-location-dot mr-2 text-brand-cyan"></i>D-31, Near Jinnah Institute, D Block, Satellite Town, Rawalpindi</li>
+          <li><i class="fa-solid fa-phone mr-2 text-brand-cyan"></i>0337-0100454</li>
+          <li><i class="fa-solid fa-envelope mr-2 text-brand-cyan"></i>rwp@cstechnologies.com.pk</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Newsletter</h4>
+        <p class="text-sm mb-3">Get updates on new batches & courses.</p>
+        <form id="newsletter-form" class="flex gap-2">
+          <input type="email" placeholder="Your email" class="flex-1 px-3 py-2 rounded-lg bg-white/10 text-white text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-cyan" required />
+          <button class="btn-primary text-sm" type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <p id="newsletter-msg" class="text-xs text-brand-cyan mt-2 hidden">Subscribed!</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 mt-10 pt-6 text-center text-sm text-slate-400">
+      &copy; <span id="year"></span> CS Technologies Rawalpindi. All rights reserved.
+    </div>
+  </footer>
+
+  <a id="whatsapp-btn" class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 z-40 flex items-center justify-center text-white text-2xl shadow-soft animate-pulse-slow" href="https://wa.me/923370100454" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ============ CHATBOT WIDGET ============ -->
+  <button id="chatbot-toggle" class="fixed bottom-6 right-24 w-14 h-14 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep z-40 flex items-center justify-center text-brand-navy text-2xl shadow-soft hover:scale-110 transition" aria-label="Open chat assistant">
+    <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" aria-hidden="true">
+      <circle cx="20" cy="4" r="1.8" fill="#00F5FF"/>
+      <path d="M20 5.8 L20 10" stroke="#00F5FF" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="7" y="10" width="26" height="23" rx="7" fill="#0D1B2A" stroke="#00F5FF" stroke-width="1.8"/>
+      <circle cx="15" cy="19" r="2.8" fill="#00F5FF"/>
+      <circle cx="25" cy="19" r="2.8" fill="#00F5FF"/>
+      <circle cx="15.8" cy="18.2" r="0.8" fill="#ffffff"/>
+      <circle cx="25.8" cy="18.2" r="0.8" fill="#ffffff"/>
+      <path d="M16 27 Q20 30 24 27" stroke="#00F5FF" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <circle cx="9" cy="22" r="1" fill="#00F5FF" opacity="0.6"/>
+      <circle cx="31" cy="22" r="1" fill="#00F5FF" opacity="0.6"/>
+    </svg>
+    <span class="chatbot-badge absolute -top-1 -right-1 w-5 h-5 rounded-full bg-brand-accent text-white text-[10px] flex items-center justify-center">1</span>
+  </button>
+
+  <div id="chatbot-window" class="fixed bottom-24 right-6 z-50 w-[480px] max-w-[calc(100vw-3rem)] h-[680px] max-h-[calc(100vh-8rem)] hidden flex-col rounded-2xl overflow-hidden shadow-2xl glass-chat" role="dialog" aria-label="Chat assistant">
+    <div class="chatbot-header flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-brand-navy to-brand-deep text-white">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center text-brand-navy text-lg font-bold">CS</div>
+      <div class="flex-1">
+        <p class="font-heading font-semibold leading-tight">CS Assistant</p>
+        <p class="text-xs text-brand-cyan flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span> Online</p>
+      </div>
+      <button id="chatbot-close" class="w-8 h-8 rounded-full hover:bg-white/20 flex items-center justify-center" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="chatbot-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-brand-navy/40" aria-live="polite"></div>
+    <div id="chatbot-suggestions" class="flex flex-wrap gap-2 px-3 py-2 bg-brand-navy/60 border-t border-white/5"></div>
+    <form id="chatbot-form" class="flex items-center gap-2 p-3 bg-brand-navy/80 border-t border-white/10">
+      <input id="chatbot-input" type="text" placeholder="Type your question…" autocomplete="off" class="flex-1 px-3 py-2 rounded-full bg-white/10 text-white text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-cyan" />
+      <button type="submit" class="w-10 h-10 rounded-full btn-primary flex items-center justify-center" aria-label="Send"><i class="fa-solid fa-paper-plane text-sm"></i></button>
+    </form>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

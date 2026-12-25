@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | CS Technologies Rawalpindi</title>
+  <meta name="description" content="Learn about CS Technologies Rawalpindi — premier IT training institute empowering youth since 2015." />
+  <meta name="theme-color" content="#0D1B2A" />
+  <script>(function(){var t=localStorage.getItem('theme')||'dark';if(t==='dark')document.documentElement.classList.add('dark');})();</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1f44'/><text x='50' y='62' font-size='42' text-anchor='middle' fill='%2322d3ee' font-family='Arial' font-weight='bold'>CS</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+        darkMode: 'class',
+    theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy:  '#0D1B2A',
+              deep:  '#1B263B',
+              cyan:  '#00F5FF',
+              accent:'#FF6B00',
+              gold:  '#fbbf24'
+            }
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body:    ['Inter', 'sans-serif']
+          },
+          boxShadow: {
+            glow: '0 0 30px rgba(34,211,238,0.35)',
+            soft: '0 10px 40px -10px rgba(0,0,0,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="about" class="font-body text-slate-800 antialiased overflow-x-hidden dark:text-slate-100">
+
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 z-[90] bg-gradient-to-r from-brand-cyan to-brand-accent w-0"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2 group" aria-label="CS Technologies home">
+        <svg viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg" class="h-20 w-auto group-hover:scale-110 transition" aria-label="CS Technologies logo">
+  <rect x="0" y="0" width="110" height="130" rx="14" fill="#ffffff" stroke="#29ABE2" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 5 22 L 16 22 L 30 52 L 16 82 L 5 82 L 18 52 Z" fill="#29ABE2"/>
+  <path d="M 13 30 L 22 30 L 31 52 L 22 74 L 13 74 L 22 52 Z" fill="#2E3192"/>
+  <text x="62" y="62" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="900"><tspan fill="#29ABE2">C</tspan><tspan fill="#2E3192">S</tspan></text>
+  <text x="55" y="95" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#2E3192" font-weight="500">Technologies</text>
+</svg>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-1 font-medium text-sm">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="courses.html">Courses</a></li>
+        <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li><a class="nav-link" href="government.html">Gov. Programs</a></li>
+        <li><a class="nav-link" href="schedule.html">Schedule</a></li>
+        <li><a class="nav-link" href="instructors.html">Instructors</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-1.5">
+        <!-- Theme toggle -->
+        <button id="theme-toggle" class="w-10 h-10 rounded-lg glass flex items-center justify-center" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun text-brand-accent hidden dark:block"></i>
+          <i class="fa-solid fa-moon text-brand-cyan dark:hidden"></i>
+        </button>
+        <!-- Search bar -->
+        <div class="relative hidden lg:block">
+          <input id="nav-search" type="text" placeholder="Search..." class="w-32 px-3 py-1.5 pl-8 rounded-lg text-sm bg-white dark:bg-white/10 border border-cyan-500/40 dark:border-white/15 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-brand-cyan focus:w-40 transition-all" />
+          <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <div id="search-results" class="absolute top-full right-0 mt-2 w-72 max-h-80 overflow-y-auto rounded-xl bg-brand-navy border border-brand-cyan/30 shadow-2xl hidden z-50 dark:bg-brand-deep dark:bg-brand-navy"></div>
+        </div>
+
+        <a href="enroll.html" class="hidden sm:inline-flex btn-primary text-sm">Enroll Now</a>
+        <button id="menu-toggle" class="lg:hidden w-10 h-10 rounded-lg glass flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars text-brand-cyan"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-brand-navy/95 backdrop-blur-xl border-t border-white/10">
+      <div class="px-4 py-3">
+        <div class="relative">
+          <input id="nav-search-mobile" type="text" placeholder="Search courses..." class="w-full px-4 py-2 pl-9 rounded-lg text-sm bg-white dark:bg-white/10 border border-cyan-500/40 dark:border-white/15 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-brand-cyan" />
+          <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <div id="search-results-mobile" class="absolute top-full left-0 right-0 mt-2 max-h-64 overflow-y-auto rounded-xl bg-brand-navy border border-brand-cyan/30 shadow-2xl hidden z-50 dark:bg-brand-deep dark:bg-brand-navy"></div>
+        </div>
+      </div>
+      <ul class="px-4 py-4 space-y-1 font-medium">
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="index.html">Home</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="about.html">About</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="courses.html">Courses</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="certifications.html">Certifications</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="government.html">Gov. Programs</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="schedule.html">Schedule</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="instructors.html">Instructors</a></li>
+        <li><a class="mobile-link block py-2 px-3 rounded-lg hover:bg-white/10" href="contact.html">Contact</a></li>
+        <li><a class="block py-2 px-3 rounded-lg bg-brand-accent text-white text-center mt-2" href="enroll.html">Enroll Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="pt-16">
+    <!-- Animated background (matches index page) -->
+    <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+      <div class="hero-bg absolute inset-0"></div>
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+      <div class="absolute inset-0 particle-dots opacity-30"></div>
+      <div class="floating-shapes absolute inset-0" aria-hidden="true">
+        <span class="shape shape-1"><i class="fa-brands fa-python"></i></span>
+        <span class="shape shape-2"><i class="fa-brands fa-js"></i></span>
+        <span class="shape shape-3"><i class="fa-brands fa-react"></i></span>
+        <span class="shape shape-4"><i class="fa-solid fa-network-wired"></i></span>
+        <span class="shape shape-5"><i class="fa-solid fa-shield-halved"></i></span>
+        <span class="shape shape-6"><i class="fa-brands fa-html5"></i></span>
+      </div>
+    </div>
+<section id="about" class="py-20 relative overflow-hidden">
+      <!-- Aurora blobs -->
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-3"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Who We Are</span>
+          <h2>About CS Technologies</h2>
+          <p>Empowering Rawalpindi's youth with world-class IT skills since 2015.</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div class="relative" data-aos="fade-right">
+            <div class="rounded-3xl overflow-hidden gradient-border p-1 reveal-img">
+              <img src="https://placehold.co/600x400/0d2a5c/22d3ee?text=Campus+%28placeholder%29" alt="CS Technologies campus" class="rounded-2xl w-full" loading="lazy" />
+            </div>
+            <div class="absolute -bottom-5 -right-5 glass rounded-2xl p-4 shadow-soft hidden sm:block glow-pulse z-10">
+              <p class="text-3xl font-bold text-brand-cyan">98%</p>
+              <p class="text-xs">Placement Rate</p>
+            </div>
+            <!-- Floating decorative orb -->
+            <div class="absolute -top-8 -left-8 orb -z-10"></div>
+          </div>
+          <div data-aos="fade-left">
+            <h3 class="font-heading text-2xl font-bold mb-3">Our Mission</h3>
+            <p class="text-slate-600 mb-6 dark:text-slate-300">To bridge the IT skills gap in Pakistan by delivering affordable, industry-aligned training and internationally recognized certifications.</p>
+            <h3 class="font-heading text-2xl font-bold mb-3">Our Vision</h3>
+            <p class="text-slate-600 mb-6 dark:text-slate-300">To be the leading IT training institute in the region, producing job-ready professionals for the global digital economy.</p>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="feature-mini"><i class="fa-solid fa-desktop"></i><span>Modern Labs</span></div>
+              <div class="feature-mini"><i class="fa-solid fa-wifi"></i><span>High-Speed Internet</span></div>
+              <div class="feature-mini"><i class="fa-solid fa-tv"></i><span>Projectors & AC Rooms</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section id="why" class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Advantages</span>
+          <h2>Why Choose Us</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up"><i class="fa-solid fa-industry float-icon"></i><h3>Industry Curriculum</h3><p>Designed with input from hiring companies.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-hand-holding-dollar float-icon"></i><h3>Affordable Fees</h3><p>Installments & government subsidies available.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-briefcase float-icon"></i><h3>Job Placement</h3><p>Dedicated placement cell & alumni network.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-laptop float-icon"></i><h3>Hands-on Labs</h3><p>Real projects, not just theory.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up"><i class="fa-solid fa-globe float-icon"></i><h3>Global Certifications</h3><p>Huawei, Cisco, CompTIA & more.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-clock float-icon"></i><h3>Flexible Timings</h3><p>Morning & evening batches.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-users float-icon"></i><h3>Small Batches</h3><p>Personal attention for every student.</p></div>
+          <div class="why-card glass rounded-2xl glow-ring" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-rocket float-icon"></i><h3>Freelancing Support</h3><p>Profile building & client guidance.</p></div>
+        </div>
+      </div>
+    </section>
+
+<section id="testimonials" class="py-20 bg-brand-deep dark:bg-brand-navy">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Success Stories</span>
+          <h2>Student Testimonials</h2>
+        </div>
+        <div class="relative" data-aos="fade-up">
+          <div id="testimonial-track" class="overflow-hidden"></div>
+          <button id="ts-prev" class="ts-nav left-2" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+          <button id="ts-next" class="ts-nav right-2" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+          <div id="ts-dots" class="flex justify-center gap-2 mt-4"></div>
+        </div>
+      </div>
+    </section>
+
+<section id="alumni" class="py-20 bg-slate-50 dark:bg-brand-deep/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Our Graduates</span>
+          <h2>Trained Students</h2>
+          <p>Success stories of students who transformed their careers at CS Technologies.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center font-bold text-brand-navy">AH</div>
+              <div><h4 class="font-heading font-bold">Ali Hassan</h4><p class="text-xs text-slate-500 dark:text-slate-400">Android App Development</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>Junior Android Developer</strong> at TechSoft Solutions, Islamabad.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-accent to-brand-deep flex items-center justify-center font-bold text-white">FK</div>
+              <div><h4 class="font-heading font-bold">Fatima Khan</h4><p class="text-xs text-slate-500 dark:text-slate-400">Data Analytics Course</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>Data Analyst (Remote)</strong> for a UK-based fintech company.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center font-bold text-brand-navy">BA</div>
+              <div><h4 class="font-heading font-bold">Bilal Ahmed</h4><p class="text-xs text-slate-500 dark:text-slate-400">Full Stack Web Development</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>MERN Stack Developer</strong> at Systems Limited, Lahore.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-accent to-brand-deep flex items-center justify-center font-bold text-white">HT</div>
+              <div><h4 class="font-heading font-bold">Hamza Tariq</h4><p class="text-xs text-slate-500 dark:text-slate-400">Cyber Security Course</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>SOC Analyst</strong> at Cyber Defense Pvt Ltd, Rawalpindi.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center font-bold text-brand-navy">ZA</div>
+              <div><h4 class="font-heading font-bold">Zainab Ali</h4><p class="text-xs text-slate-500 dark:text-slate-400">AI Professional Course</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>ML Engineer</strong> at AI Innovations, Islamabad.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-accent to-brand-deep flex items-center justify-center font-bold text-white">IY</div>
+              <div><h4 class="font-heading font-bold">Imran Yousaf</h4><p class="text-xs text-slate-500 dark:text-slate-400">Android App Development</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>Mobile App Developer</strong> at AppGenix, Rawalpindi.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center font-bold text-brand-navy">AS</div>
+              <div><h4 class="font-heading font-bold">Ayesha Siddiqui</h4><p class="text-xs text-slate-500 dark:text-slate-400">AI Professional Course</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>AI Research Assistant</strong> at NUST, Islamabad.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-accent to-brand-deep flex items-center justify-center font-bold text-white">SM</div>
+              <div><h4 class="font-heading font-bold">Sana Malik</h4><p class="text-xs text-slate-500 dark:text-slate-400">Full Stack Web Development</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>Frontend Developer</strong> at Creative Tech, Rawalpindi.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+          <div class="glass rounded-2xl p-5 hover-lift" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center font-bold text-brand-navy">UK</div>
+              <div><h4 class="font-heading font-bold">Usman Khan</h4><p class="text-xs text-slate-500 dark:text-slate-400">Cyber Security Course</p></div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Now working as <strong>Penetration Tester</strong> at SecureNet, Islamabad.</p>
+            <span class="inline-block mt-2 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs">Hired 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-brand-navy text-slate-300 pt-16 pb-6 dark:bg-brand-deep dark:bg-brand-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <svg viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg" class="h-32 w-auto" aria-label="CS Technologies logo">
+  <rect x="0" y="0" width="110" height="130" rx="14" fill="#ffffff" stroke="#29ABE2" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 5 22 L 16 22 L 30 52 L 16 82 L 5 82 L 18 52 Z" fill="#29ABE2"/>
+  <path d="M 13 30 L 22 30 L 31 52 L 22 74 L 13 74 L 22 52 Z" fill="#2E3192"/>
+  <text x="62" y="62" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="900"><tspan fill="#29ABE2">C</tspan><tspan fill="#2E3192">S</tspan></text>
+  <text x="55" y="95" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#2E3192" font-weight="500">Technologies</text>
+</svg>
+        </div>
+        <p class="text-sm">IT training, certifications & government skills programs in Rawalpindi, Pakistan.</p>
+        <div class="flex gap-3 mt-4">
+          <a class="social-ico" href="https://www.facebook.com/share/1Dxk9Rs6bh/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a class="hover:text-brand-cyan" href="about.html">About</a></li>
+          <li><a class="hover:text-brand-cyan" href="courses.html">Courses</a></li>
+          <li><a class="hover:text-brand-cyan" href="certifications.html">Certifications</a></li>
+          <li><a class="hover:text-brand-cyan" href="government.html">Gov. Programs</a></li>
+          <li><a class="hover:text-brand-cyan" href="schedule.html">Schedule</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Contact</h4>
+        <ul class="space-y-2 text-sm">
+          <li><i class="fa-solid fa-location-dot mr-2 text-brand-cyan"></i>D-31, Near Jinnah Institute, D Block, Satellite Town, Rawalpindi</li>
+          <li><i class="fa-solid fa-phone mr-2 text-brand-cyan"></i>0337-0100454</li>
+          <li><i class="fa-solid fa-envelope mr-2 text-brand-cyan"></i>rwp@cstechnologies.com.pk</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold mb-3 text-white">Newsletter</h4>
+        <p class="text-sm mb-3">Get updates on new batches & courses.</p>
+        <form id="newsletter-form" class="flex gap-2">
+          <input type="email" placeholder="Your email" class="flex-1 px-3 py-2 rounded-lg bg-white/10 text-white text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-cyan" required />
+          <button class="btn-primary text-sm" type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <p id="newsletter-msg" class="text-xs text-brand-cyan mt-2 hidden">Subscribed!</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 mt-10 pt-6 text-center text-sm text-slate-400">
+      &copy; <span id="year"></span> CS Technologies Rawalpindi. All rights reserved.
+    </div>
+  </footer>
+
+  <a id="whatsapp-btn" class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 z-40 flex items-center justify-center text-white text-2xl shadow-soft animate-pulse-slow" href="https://wa.me/923370100454" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ============ CHATBOT WIDGET ============ -->
+  <button id="chatbot-toggle" class="fixed bottom-6 right-24 w-14 h-14 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep z-40 flex items-center justify-center text-brand-navy text-2xl shadow-soft hover:scale-110 transition" aria-label="Open chat assistant">
+    <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" aria-hidden="true">
+      <circle cx="20" cy="4" r="1.8" fill="#00F5FF"/>
+      <path d="M20 5.8 L20 10" stroke="#00F5FF" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="7" y="10" width="26" height="23" rx="7" fill="#0D1B2A" stroke="#00F5FF" stroke-width="1.8"/>
+      <circle cx="15" cy="19" r="2.8" fill="#00F5FF"/>
+      <circle cx="25" cy="19" r="2.8" fill="#00F5FF"/>
+      <circle cx="15.8" cy="18.2" r="0.8" fill="#ffffff"/>
+      <circle cx="25.8" cy="18.2" r="0.8" fill="#ffffff"/>
+      <path d="M16 27 Q20 30 24 27" stroke="#00F5FF" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <circle cx="9" cy="22" r="1" fill="#00F5FF" opacity="0.6"/>
+      <circle cx="31" cy="22" r="1" fill="#00F5FF" opacity="0.6"/>
+    </svg>
+    <span class="chatbot-badge absolute -top-1 -right-1 w-5 h-5 rounded-full bg-brand-accent text-white text-[10px] flex items-center justify-center">1</span>
+  </button>
+
+  <div id="chatbot-window" class="fixed bottom-24 right-6 z-50 w-[480px] max-w-[calc(100vw-3rem)] h-[680px] max-h-[calc(100vh-8rem)] hidden flex-col rounded-2xl overflow-hidden shadow-2xl glass-chat" role="dialog" aria-label="Chat assistant">
+    <div class="chatbot-header flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-brand-navy to-brand-deep text-white">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-cyan to-brand-deep flex items-center justify-center text-brand-navy text-lg font-bold">CS</div>
+      <div class="flex-1">
+        <p class="font-heading font-semibold leading-tight">CS Assistant</p>
+        <p class="text-xs text-brand-cyan flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span> Online</p>
+      </div>
+      <button id="chatbot-close" class="w-8 h-8 rounded-full hover:bg-white/20 flex items-center justify-center" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="chatbot-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-brand-navy/40" aria-live="polite"></div>
+    <div id="chatbot-suggestions" class="flex flex-wrap gap-2 px-3 py-2 bg-brand-navy/60 border-t border-white/5"></div>
+    <form id="chatbot-form" class="flex items-center gap-2 p-3 bg-brand-navy/80 border-t border-white/10">
+      <input id="chatbot-input" type="text" placeholder="Type your question…" autocomplete="off" class="flex-1 px-3 py-2 rounded-full bg-white/10 text-white text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-cyan" />
+      <button type="submit" class="w-10 h-10 rounded-full btn-primary flex items-center justify-center" aria-label="Send"><i class="fa-solid fa-paper-plane text-sm"></i></button>
+    </form>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
